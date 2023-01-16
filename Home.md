@@ -12,7 +12,7 @@ I[Operations] --> J[Governance]
 J --> K[SOPs]
 K --> L[Write SOP for monitoring SP search logs]
 J --> M[Vendor Management]
-M --> N[Renew Nintex Contract]
+M --> N[Renew A Vendor Contract]
 ```
 ### As above, but from Left to right (displays more complex hierarchy better):
 ```mermaid
@@ -28,13 +28,13 @@ G --> H[Unit of work]
 ### Another example:
 ```mermaid
 graph LR;
-A[Operations] --> B[Ops-ECCCO]
-B --> C[Ops-ECCCO-Change Requests]
+A[Operations] --> B[Ops-ProductA]
+B --> C[Ops-ProductA-Change Requests]
 C --> D[Update Views to filter better]
-C --> E[Update Nintex workflow to email more people]
-B --> F[Ops-ECCCO-Communications]
-F --> G[News at ECCC - Release 1.0.1]
-F --> H[News at ECCC - Release 1.1.0]
+C --> E[Update workflow to email more people]
+B --> F[Ops-ProductA-Communications]
+F --> G[News at Company - Announce Release 1.0.1]
+F --> H[News at Company- Announce Release 1.1.0]
 ```
  
 ### Last example:
