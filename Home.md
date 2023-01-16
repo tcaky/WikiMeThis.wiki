@@ -1,6 +1,6 @@
 ### Description of overall purpose of how we are currently using boards in the EC3 project.
  
-::: mermaid
+```mermaid
 graph TD;
 A[EPIC] --> B[FEATURE]
 B --> C[USER STORY]
@@ -13,9 +13,9 @@ J --> K[SOPs]
 K --> L[Write SOP for monitoring SP search logs]
 J --> M[Vendor Management]
 M --> N[Renew Nintex Contract]
-:::
+```
 ### As above, but from Left to right (displays more complex hierarchy better):
-::: mermaid
+```mermaid
 graph LR;
 A[EPIC] --> B[FEATURE]
 B --> C[USER STORY]
@@ -23,10 +23,10 @@ C --> D[TASK]
 E[High level grouping] --> F[Product]
 F --> G[Work Type Group]
 G --> H[Unit of work]
-:::
+```
  
 ### Another example:
-::: mermaid
+```mermaid
 graph LR;
 A[Operations] --> B[Ops-ECCCO]
 B --> C[Ops-ECCCO-Change Requests]
@@ -35,10 +35,10 @@ C --> E[Update Nintex workflow to email more people]
 B --> F[Ops-ECCCO-Communications]
 F --> G[News at ECCC - Release 1.0.1]
 F --> H[News at ECCC - Release 1.1.0]
-:::
+```
  
 ### Last example:
-::: mermaid
+```mermaid
 graph LR;
 A[Operations] --> B[Ops-General]
 B --> C[Ops-General-Infrastructure]
@@ -48,4 +48,4 @@ E --> F[Get Cert for Server 001]
 E --> G[Get Cert for Server 002]
 E --> H[Get Cert for Server 003]
 E --> I[Get Cert for Server 004]
-:::
+```
