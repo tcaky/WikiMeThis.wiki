@@ -7,8 +7,8 @@
 * ✔[Mermaid ERD](wiki/Mermaid-ERD) 
 * ✔[Mermaid flowchart](wiki/Mermaid-flowchart) 
 * ✔[Mermaid Gantt](wiki/Mermaid-Gantt) 
-* ✔[Mermaid C4C Context diagram](wiki/Mermaid-C4C-Context-diagram) 
-* ✔[Mermaid C4C Context diagram](wiki/Mermaid-C4C-Context-diagram) 
+* ✔[Mermaid Gitgraph](wiki/Mermaid-Gitgraph) 
+* ✔[Mermaid graph example](wiki/Mermaid-graph-example) 
 
 
 
