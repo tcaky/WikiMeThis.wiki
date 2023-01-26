@@ -1,9 +1,9 @@
-#Brain Dump
+# Brain Dump
 
 https://github.com/PHACDataHub/node-microservices-demo
 
 
-#Resources mentioned by Mike:
+# Resources mentioned by Mike:
 * https://github.com/golang-migrate/migrate
 * https://minikube.sigs.k8s.io/docs/start/
 * [How the Department of Defense uses GitOps to bake in security](https://www.youtube.com/watch?v=El1Eh-qaVKU)
@@ -31,7 +31,7 @@ https://github.com/PHACDataHub/node-microservices-demo
 * [New Paradigms for the Next Era of Security](https://www.youtube.com/watch?v=VaE3jLPB4zU)
 
 
-#John - PHAC and HC Enterprise Architecture
+# John - PHAC and HC Enterprise Architecture
 * PHAC naming standard: http://mysource.hc-sc.gc.ca/eng/policy/ss/guideline-standard-naming-convention
 * HC/PHAC Enterprise Architecture group https://jill.hc-sc.gc.ca/confluence/pages/viewpage.action?pageId=106267998
 * Archimate
