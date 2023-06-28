@@ -1,6 +1,7 @@
 ```mermaid
 graph TD;
-A[GitHub Repo] --> B[GCP Cloud Repo]
-B <--> C[ACM ConfigController]
-C --> D[Cloud Infrastructure]
+A(User Pull Request) -->
+B[GitHub Repo] --> C[GCP Cloud Repo]
+C <--> D[ACM ConfigController]
+D --> E[Cloud Infrastructure]
 ```
