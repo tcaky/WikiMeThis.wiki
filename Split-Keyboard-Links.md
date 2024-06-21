@@ -9,3 +9,6 @@
 * https://shop.keyboard.io/products/model-100
 * Custom key cap legends: https://www.youtube.com/watch?v=jNZkzK4l0F8
 * Dye Sublimation prints for Custom key cap legends: https://www.etsy.com/ca/listing/549370705/custom-sublimation-transfers-sizes-up-to?ref=yr_purchases&variation0=683256315&variation1=3387130269
+* https://github.com/foostan/crkbd
+* https://github.com/MakotoKurauchi/helix
+* https://github.com/kata0510/Lily58
