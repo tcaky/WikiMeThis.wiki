@@ -12,3 +12,6 @@
 * https://github.com/foostan/crkbd
 * https://github.com/MakotoKurauchi/helix
 * https://github.com/kata0510/Lily58
+* https://www.keyboard.university/
+* https://kbd.news/
+* https://zealpc.net/products/zilent?variant=5894817710118
