@@ -1,3 +1,22 @@
+
+
+
+
+Mermaid Tests in GitHub index page:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Testing to see which Mermaid diagrams are supported on GitHub
 
 🟢 = renders; 🔴 = does not render
