@@ -1,3 +1,7 @@
+* https://splitkb.com/products/kyria-rev3
+* https://splitkb.com/products/manfrotto-pocket-tripod?variant=39254223814733
+* https://splitkb.com/products/tenting-puck
+* https://www.zsa.io/voyager/buy
 * https://dygma.com/products/dygma-defy
 * https://www.moergo.com/collections/glove80-keyboards/products/glove80-split-ergonomic-keyboard-revision-2?variant=47282998739217
 * https://bastardkb.com/charybdis/
